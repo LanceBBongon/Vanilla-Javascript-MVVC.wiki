@@ -16,8 +16,7 @@ MVVC stands for Model-View-View-Controller which is a software design that separ
   * If you got data from model that needs to be displayed, and/or you need to dynamically create a user interface (i.e. buttons, input, checkboxes). This is where the view presentation logic resides. 
 
 * Controller ~ handles the related aspect of user interaction with the program.
-  * Every time users interact with the program events such as buttons being clicked, a mouse is hovering a certain area can be detected, it would need to get processed by the program, and the controller is the place that process such events.
-
+  * Every time users interact with the program events such as buttons being clicked, a mouse is hovering a certain area can be detected. These occurring events are processed in the controller.
 
 
 
