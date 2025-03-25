@@ -2,7 +2,7 @@ Welcome to the Vanilla-Javascript-MVVC wiki!
 
 This is the start of the wiki page mainly demonstrating on how to make an MVVC project using vanilla JavaScript for scalability and maintainability. 
 
-##What does MVVC stands for?
+# What does MVVC stands for?
 
 MVVC stands for Model-View-View-Controller which is a software design that separates the program into manageable chunks in an effort to make it maintainable and scalable. 
 
