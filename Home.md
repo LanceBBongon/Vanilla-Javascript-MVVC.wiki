@@ -1,6 +1,6 @@
 Welcome to the Vanilla-Javascript-MVVC wiki!
 
-This page is a demonstration on how to make an MVVC project using vanilla JavaScript for scalability and maintainability. 
+This is the start of the wiki page mainly demonstrating on how to make an MVVC project using vanilla JavaScript for scalability and maintainability. 
 
 #What does MVVC stands for?
 
