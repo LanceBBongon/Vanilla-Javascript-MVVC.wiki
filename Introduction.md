@@ -15,4 +15,6 @@ You are certainly free to explore and use those as you like. However, if you hav
 - You can only use a browser.
 - You are restricted by administrative privileges.
 - You got a lot of constraints ~ but HTML, CSS, and JavaScript isn't one of them, and is in fact the only constraints.
-- You prefer MVC which is scalable and maintainable for the long-term viability of the program.
+- You prefer MVC or is in need of scalable and maintainable for the long-term viability of the program.
+
+Using MVVC can be for you.
