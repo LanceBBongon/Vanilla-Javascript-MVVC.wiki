@@ -9,13 +9,14 @@ MVVC stands for Model-View-View-Controller which is a software design that separ
 * Model ~ handles all data related logic of the program. Anything related to the creation, read, update, and deletion of data.
   * Data can be any form of information, this can be your first name, lastname, age, and etc. 
   * If data needs to persist model has all the instructions on how to create, read, update, and delete data.
-* View ~ handles all the user interface related items like buttons, text, and etc...
-  * In the case of Vanilla-JavaScript-MVVC this refers to the references of the input such as document.getElementByID() which has a few states such us update the text of the input, handle events (i.e. button click), handle and process incoming data type.
-  * 
 
+* View ~ handles all the user interface related items like buttons, text, and etc...
+  * In the case of Vanilla-JavaScript-MVVC this refers to the references of the input such as `document.getElementByID()` which has a few states such us update the text of the input, handle events (i.e. button click), process incoming data type, and at times process outgoing data.
 * View ~ handles all data related presentation logic. 
-  * If you got data from model that needs to be displayed, and/or you need to dynamically create a user interface (i.e. buttons, input, checkboxes). 
-* Controller ~ handles the related aspect of user related interaction with the program. When a user 
+  * If you got data from model that needs to be displayed, and/or you need to dynamically create a user interface (i.e. buttons, input, checkboxes). This is where the view presentation logic resides. 
+
+* Controller ~ handles the related aspect of user interaction with the program.
+  * Every time users interact with the program events such as buttons being clicked, a mouse is hovering a certain area can be detected, it would need to get processed by the program, and the controller is the place that process such events.
 
 
 
