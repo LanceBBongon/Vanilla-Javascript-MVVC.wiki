@@ -18,16 +18,25 @@ Now it doesn't really matter where you store the project folder. I'm storing min
 We do need to create the project files and folder. It's up to you how you want to go about it. 
 
 You can download the template project below:
+
 https://github.com/LanceBBongon/Vanilla-Javascript-MVVC-Template
 
 or
 
-You can follow the instructions below
+You can create all the files and folders using the command prompt using the Graphical User Interface (GUI) or the command prompt
+<pre>
+───Vanilla-Javascript-MVVC
+    │   index.html
+    │   License
+    │   README.md
+    │
+    ├───applet
+    │   │   applet.js
+    │   │
+    │   ├───add_number_to_list
+    │   └───edit_number_from_list
+    ├───css
+    └───libs
+</pre>
 
-
-Step 1): Open up command prompt or bash, then type in 
-```
-cd /Desktop
-```
-Step 2): Create the files using the following:
 
