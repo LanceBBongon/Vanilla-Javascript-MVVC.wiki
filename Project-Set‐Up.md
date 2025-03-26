@@ -23,20 +23,20 @@ https://github.com/LanceBBongon/Vanilla-Javascript-MVVC-Template
 
 or
 
-You can create all the files and folders using the Graphical User Interface (GUI) or the command prompt.
+You can create all the files and folders using the Graphical User Interface (GUI) or the command prompt. So long as you can organize the files and folder like the figure below:
 <pre>
-───Vanilla-Javascript-MVVC
-    │   index.html
-    │   License
-    │   README.md
+───Vanilla-Javascript-MVVC top-level folder
+    │   index.html file
+    │   License file
+    │   README.md file
     │
-    ├───applet
-    │   │   applet.js
+    ├───applet folder
+    │   │   applet.js file
     │   │
-    │   ├───add_number_to_list
-    │   └───edit_number_from_list
-    ├───css
-    └───libs
+    │   ├───add_number_to_list folder
+    │   └───edit_number_from_list folder
+    ├───css folder
+    └───libs folder
 </pre>
 
 
