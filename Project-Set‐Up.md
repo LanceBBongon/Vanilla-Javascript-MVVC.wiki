@@ -23,7 +23,7 @@ https://github.com/LanceBBongon/Vanilla-Javascript-MVVC-Template
 
 or
 
-You can create all the files and folders using the command prompt using the Graphical User Interface (GUI) or the command prompt
+You can create all the files and folders using the Graphical User Interface (GUI) or the command prompt.
 <pre>
 ───Vanilla-Javascript-MVVC
     │   index.html
