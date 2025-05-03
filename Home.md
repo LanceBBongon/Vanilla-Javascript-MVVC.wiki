@@ -12,7 +12,7 @@ MVVC stands for Model-View-View-Controller which is a software design that separ
   * If data needs to persist model has all the instructions on how to create, read, update, and delete data.
 
 ## The View
-In the case of the two views used in vanila JavaScript MVVC Architecture 
+In the case of the two views used in vanilla JavaScript MVVC Architecture 
 
 * ViewUI ~ handles all the references to HTML. This is where all the document.getElementByID() references are located. 
   * The reason why document.getElementByID() are placed in a specific JavaScript file is because of how document.getElementByID() and all the references to the HTML are highly coupled. Meaning making changes in one place can affect other places, whilst making the code base loosely coupled mean that making changes in one file doesn't affect all the other JavaScript file. 
