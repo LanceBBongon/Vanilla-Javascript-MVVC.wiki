@@ -23,7 +23,5 @@ In the case of the two views used in vanilla JavaScript MVVC Architecture
 
 ## The Controller
 * Controller ~ handles the related aspect of user interaction with the program.
-  * Every time users interact with the program events such as buttons being clicked, a mouse is hovering a certain, or any event where user has intent on making an input are events that are processed by the controller.
-
-
-
+  * Every time users interact with the program events such as buttons being clicked, a mouse hovering in a certain area, or any event of an input are all coded in the controller.
+  * Controllers are also where the lot of view and model interact with each other. 
