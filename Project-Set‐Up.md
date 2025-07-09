@@ -34,7 +34,7 @@ Below is a snapshot of how I organized my project folder.
 
 controllers/: Logic for handling user requests and coordinating responses (usually talk to models and views).
 
-models/: Database schema and interactions with storage or data. Handles CRUD after interacting with config file/s.
+models/: Database schema and interactions with storage or data. Handles CRUD ~ create, read, update, and delete.
 * Create: Adding new data records to a storage system.
 * Read: Retrieving existing data from a storage system.
 * Update: Modifying existing data records in a storage system.
