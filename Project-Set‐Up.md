@@ -30,7 +30,7 @@ Below is a snapshot of how I organized my project folder.
     └───config folder
 </pre>
 
-# 📁 Organization of folder explained.
+# 📁 Organization of folders explained.
 
 controllers/: Logic for handling user requests and coordinating responses (usually talk to models and views).
 
