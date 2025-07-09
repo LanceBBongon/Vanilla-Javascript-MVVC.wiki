@@ -6,7 +6,7 @@ This is the start of the wiki page mainly demonstrating on how to make an MVVC p
 # What does MVVC stands for?
 MVVC stands for Model-View-View-Controller which is a software design that separates the program into manageable chunks in an effort to make it maintainable and scalable. 
 
-## The model
+## The Model
 * Model ~ handles all data related logic of the program. Anything related to the creation, read, update, and deletion of data.
   * Data can be any form of information, this can be your first name, lastname, age, and etc. 
   * If data needs to persist model has all the instructions on how to create, read, update, and delete data.
