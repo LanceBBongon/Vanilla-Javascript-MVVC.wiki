@@ -35,10 +35,10 @@ Below is a snapshot of how I organized my project folder.
 controllers/: Logic for handling user requests and coordinating responses (usually talk to models and views).
 
 models/: Database schema and interactions with storage or data. Handles CRUD ~ create, read, update, and delete.
-* Create: Adding new data records to a storage system.
-* Read: Retrieving existing data from a storage system.
-* Update: Modifying existing data records in a storage system.
-* Delete: Removing data records from a storage system. 
+ * Create: Adding new data records to a storage system.
+ * Read: Retrieving existing data from a storage system.
+ * Update: Modifying existing data records in a storage system.
+ * Delete: Removing data records from a storage system. 
 
 views/: Templates for rendering the UI works in conjuction with controller.
 
@@ -47,6 +47,8 @@ uiviews/: handles html references (i.e. document.getElementByID(), and is the fi
 routes/: Defines the URL endpoints and maps them to controller functions.
 
 public/: Static assets like stylesheets, images, and html.
+
+private/: Custom functions for the purpose of authentication, logging, and etc... Anything that isn't meant for public to be viewed upon
 
 config/: Configuration files for database or environment variables. If you got any API keys or sensitive information this goes here.
 
