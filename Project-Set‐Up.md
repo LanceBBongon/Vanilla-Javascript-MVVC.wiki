@@ -30,20 +30,22 @@ Below is a snapshot of how I organized my project folder.
     └───config folder
 </pre>
 
-#Folder explanation 
+# 📁 Organization of folder explained.
 
-📁 Breakdown of Key Folders
-controllers/: Logic for handling user requests and coordinating responses (usually talk to models and render views).
+controllers/: Logic for handling user requests and coordinating responses (usually talk to models and views).
 
-models/: Database schema and interactions; often with MongoDB or SQL.
+models/: Database schema and interactions with storage or data. 
 
-views/: Templates for rendering the UI (e.g., using EJS, Pug, or Handlebars).
+views/: Templates for rendering the UI works in conjuction with controller.
+
+uiviews/: handles html references (i.e. document.getElementByID(), and is the first line of defense when it comes user data validation.
 
 routes/: Defines the URL endpoints and maps them to controller functions.
+***
 
 public/: Static assets like stylesheets, images, and html.
 
-config/: Configuration files for database or environment variables.
+config/: Configuration files for database or environment variables. If you got any API keys or sensitive information this goes here.
 
 app.js: The entry point of where the application is initialized.
 
