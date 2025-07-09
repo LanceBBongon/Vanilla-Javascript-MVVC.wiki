@@ -16,18 +16,34 @@ Below is a snapshot of how I organized my project folder.
     │   index.html file
     │   License file
     │   README.md file
-    │   libs folder
     ├───applet folder
-    │   │   UIView
-    │   │   View
-    │   │   Controller
-    │   │   Model
+    │   │   UIView folder
+    │   │   View folder
+    │   │   Controller folder
+    │   │   Model folder
     │   │   applet.js file
     │   │
     │   ├───add_number_to_list folder
     │   └───edit_number_from_list folder
-    ├───css folder
-    └───libs folder
+    ├───libs folder
+    ├───public folder
+    └───config folder
 </pre>
 
+#Folder explanation 
+
+📁 Breakdown of Key Folders
+controllers/: Logic for handling user requests and coordinating responses (usually talk to models and render views).
+
+models/: Database schema and interactions; often with MongoDB or SQL.
+
+views/: Templates for rendering the UI (e.g., using EJS, Pug, or Handlebars).
+
+routes/: Defines the URL endpoints and maps them to controller functions.
+
+public/: Static assets like stylesheets, images, and html.
+
+config/: Configuration files for database or environment variables.
+
+app.js: The entry point of where the application is initialized.
 
